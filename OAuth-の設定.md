@@ -59,7 +59,7 @@ OAuth を行うには `Client ID` と `Client Secret` が必要になります�
 
 ### 3. Client ID と Client Secret をプロジェクトに保存する
 
-プロジェクト内の `.env` (無ければ新しく作成してください) に、先程までの手順で生成した `Client ID` と `Client Secret` をコピペして保存してください。
+プロジェクト内の `.envファイル` (無ければ新しく作成してください) に、先程までの手順で生成した `Client ID` と `Client Secret` をコピペして保存してください。
 
 ```
 # .env
