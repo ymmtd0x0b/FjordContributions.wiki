@@ -41,7 +41,7 @@ GitHub API を扱うには Access Token が必要になるため(※1)、以下�
 
 
 ### 2. Personal access token をプロジェクトに保存する
-プロジェクト内の .env (無ければ新しく作成してください) に、先程の手順で生成した Personal access token をコピペして保存してください。
+プロジェクト内の `.envファイル` (無ければ新しく作成してください) に、先程の手順で生成した Personal access token をコピペして保存してください。
 
 ```
 # .env
