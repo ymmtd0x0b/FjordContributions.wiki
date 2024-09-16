@@ -1,5 +1,3 @@
-# OAuth の設定
-
 FjordContributions で使用している GitHub 認証を利用可能にする設定手順です。
 
 以下を参考に `Client ID` と `Client Secret` を生成し、プロジェクトに保存してください。
